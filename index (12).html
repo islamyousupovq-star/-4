@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+  }
+
+  header {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+  header a {
+    margin-left: 20px;
+    color: black;
+    text-decoration: none;
+  }
+
+  h1 { font-size: 45px; }
+  p  { max-width: 600px; margin: 0 auto 40px; line-height: 2; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .box {
+    color: white;
+    height: 346px;
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding-top: 30px;
+    box-sizing: border-box;
+  }
+
+  .box span {
+    display: block;
+    font-size: 90px;
+    margin-top: 50px;
+    opacity: 0.6;
+  }
+
+  .grey1  { background: #4d4d4d; }
+  .orange { background: #ec6110; }
+  .grey2  { background: #666666; }
+  .green  { background: #94c900; }
+  .grey3  { background: #7a7a7a; }
+  .blue   { background: #2bcdc5; }
+
+  @media (max-width: 991px) {
+    .grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 575px) {
+    .grid { grid-template-columns: 1fr; }
+    h1 { font-size: 30px; }
+  }
+</style>
+</head>
+
+<body>
+
+  <header>
+    <b>logo</b>
+    <div>
+      <a href="#">Home</a>
+      <a href="#">About Company</a>
+    </div>
+  </header>
+
+  <h1>We'll help manage your business</h1>
+  
+
+  <div class="grid">
+    <div class="box grey1">Consultations </div>
+    <div class="box orange">Strategy </div>
+    <div class="box grey2">Investment </div>
+    <div class="box green">Marketing </div>
+    <div class="box grey3">Startups </div>
+    <div class="box blue">Anti-crisis </div>
+  </div>
+
+</body>
+</html>
